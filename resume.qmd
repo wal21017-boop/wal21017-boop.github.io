@@ -4,6 +4,7 @@ title: My Resume
 ---
 # Brian Walsh
 BS in Data Science Winter 2027
+
 Current Position: BI Co-op Tech at Varex Imaging
 
 
