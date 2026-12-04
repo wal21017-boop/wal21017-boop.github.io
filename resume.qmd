@@ -4,12 +4,39 @@ title: My Resume
 ---
 # Brian Walsh
 BS in Data Science Winter 2027
-Current Position: Student Dispatch Team Lead
+Current Position: BI Co-op Tech at Varex Imaging
 
 
 ### Familiar with
 
-Python, R, Chemistry/Biology/Biochemistry
+- Python 
+    - pandas
+    - tenserflow
+        - keras
+    - scikit-learn (Machine learning library)
+    - Langchain (AI agent integration library)
+- R 
+    - tidyverse
+    - tidyquant
+    - ggplot
+    - dplyr
+    - regex
+- AI
+    - Agent and subagent creation
+    - Skill creation
+    - MCP (Machine Context Protocol)
+- Excel
+    - Visual Basic
+    - Advanced Excel Formulas
+- Qlik
+- Chemistry
+- Biology
+- Biochemistry
+
+#### Superficial Experience
+- SAP 
+- Atlassian 
+
 
 
 ## Education
@@ -30,8 +57,15 @@ MVP of 2020 Madison swim team
 
 ## Job Experience
 
+### Business Intelligence Intern    May 2026 - Current
+Varex Imaging
+Salt Lake City, UT
+Developed an effective machine learning model to predict monthly revenue using XGBoost algorithms
+Developed dashboards to improve quality and efficiency of inventory reporting
+Gained experience utilizing enterprise BI platforms and optimizing information distribution
 
-### Campus Dispatcher (Part-time)   April 2024 - Current
+
+### Campus Dispatcher (Part-time)   April 2024 - May 2026
 BYU-I
 Rexburg, ID 
 Operated independently and with coworkers to:
@@ -82,7 +116,6 @@ Spent 6 months focusing on teaching people the gospel.
 
 
 
-
 <!-- ### Footer
 
-Last updated: December 2025 -->
+Last updated: December 2026 -->
