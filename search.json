@@ -1,59 +1,5 @@
 [
   {
-    "objectID": "Full_Stack/project5.html",
-    "href": "Full_Stack/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 5"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project4.html",
-    "href": "Full_Stack/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project3.html",
-    "href": "Full_Stack/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project5.html",
-    "href": "Cleansing_Exploration/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "Cleansing_Exploration/project4.html",
-    "href": "Cleansing_Exploration/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "Cleansing_Exploration/project3.html",
-    "href": "Cleansing_Exploration/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
     "objectID": "cleansing.html",
     "href": "cleansing.html",
     "title": "about me",
@@ -85,83 +31,14 @@
     ]
   },
   {
-    "objectID": "Cleansing_Projects/project2.html",
-    "href": "Cleansing_Projects/project2.html",
+    "objectID": "Cleansing_Projects/project5.html",
+    "href": "Cleansing_Projects/project5.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Data Cleansing",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project5.html",
-    "href": "Story_Telling/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
       "Project 5"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project4.html",
-    "href": "Story_Telling/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project3.html",
-    "href": "Story_Telling/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Brian Walsh",
-    "section": "",
-    "text": "Resume\n\n\nMarkDown Basics"
-  },
-  {
-    "objectID": "index.html#other-features-in-progress",
-    "href": "index.html#other-features-in-progress",
-    "title": "Brian Walsh",
-    "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "Machine_Learning/project1.html",
-    "href": "Machine_Learning/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project2.html",
-    "href": "Machine_Learning/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 2"
     ]
   },
   {
@@ -185,23 +62,42 @@
     ]
   },
   {
-    "objectID": "story_telling.html",
-    "href": "story_telling.html",
-    "title": "about me",
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "My Resume",
     "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
+    "text": "BS in Data Science Winter 2027 Current Position: BI Co-op Tech at Varex Imaging\n\n\n\nPython\n\npandas\ntenserflow\n\nkeras\n\nscikit-learn (Machine learning library)\nLangchain (AI agent integration library)\n\nR\n\ntidyverse\ntidyquant\nggplot\ndplyr\nregex\n\nAI\n\nAgent and subagent creation\nSkill creation\nMCP (Machine Context Protocol)\n\nExcel\n\nVisual Basic\nAdvanced Excel Formulas\n\nQlik\nChemistry\nBiology\nBiochemistry\n\n\n\n\nSAP\nAtlassian\n\n\n\n\n\n\n\nBYU-Idaho Rexburg, ID 3.7 GPA\n\n\n\nRexburg, ID 3.8 GPA 33 ACT score Madison High School Swim Team (Fall of 2019 and 2020) State Qualifier in 2019 and 2020 seasons MVP of 2020 Madison swim team\n\n\n\n\n\n\nVarex Imaging Salt Lake City, UT Developed an effective machine learning model to predict monthly revenue using XGBoost algorithms Developed dashboards to improve quality and efficiency of inventory reporting Gained experience utilizing enterprise BI platforms and optimizing information distribution\n\n\n\nBYU-I Rexburg, ID Operated independently and with coworkers to: Respond to phone calls and assist people in resolving concerns Watched camera footage in relation to legal incidents Direct radio traffic of campus security personnel Promoted to Student Team Lead September 8 2025 Trained new student dispatchers in addition to previous duties\n\n\n\nJeppesen Farms\nRexburg, ID Put in up to 18 hours a day for two weeks in 2019 and 2020 excluding Sundays Operated heavy machinery Removed rotten potatoes, dirt clods, and rocks from good potatoes\n\n\n\nRexburg Rapids\nRexburg, ID\nLifeguard (2017-2021) Ensured safety around the pool and was first aid/CPR/AED trained Swim Coach (2017-2021) Coached several kids, some later placed highly at State level competitions Swim Teacher (2020-2021) Taught kids safety skills in and around the water and how to improve swimming ability\n\n\n\nGravity Factory\nRexburg, ID Verified patrons followed rules and stayed safe while also demonstrating acrobatic skills to patrons\n\n\n\nCold Stone\nRexburg, ID Ensured cleanliness and great customer service with a team of up to three people\n\n\n\n\nServed as a missionary for the Church of Jesus Christ of Latter Day Saints from May 2022 - April 2024. Provided service to my community, taught people about Jesus Christ, and mantained a demanding schedule.\nSouthern Colorado Spent 6 months focusing on teaching people the gospel.\nSoutheastern Idaho 18 months of service spent working at food banks, temple, libraries, and many other locations who needed volunteers."
   },
   {
-    "objectID": "story_telling.html#title-2-header",
-    "href": "story_telling.html#title-2-header",
-    "title": "about me",
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "My Resume",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "BYU-Idaho Rexburg, ID 3.7 GPA\n\n\n\nRexburg, ID 3.8 GPA 33 ACT score Madison High School Swim Team (Fall of 2019 and 2020) State Qualifier in 2019 and 2020 seasons MVP of 2020 Madison swim team"
+  },
+  {
+    "objectID": "resume.html#job-experience",
+    "href": "resume.html#job-experience",
+    "title": "My Resume",
+    "section": "",
+    "text": "Varex Imaging Salt Lake City, UT Developed an effective machine learning model to predict monthly revenue using XGBoost algorithms Developed dashboards to improve quality and efficiency of inventory reporting Gained experience utilizing enterprise BI platforms and optimizing information distribution\n\n\n\nBYU-I Rexburg, ID Operated independently and with coworkers to: Respond to phone calls and assist people in resolving concerns Watched camera footage in relation to legal incidents Direct radio traffic of campus security personnel Promoted to Student Team Lead September 8 2025 Trained new student dispatchers in addition to previous duties\n\n\n\nJeppesen Farms\nRexburg, ID Put in up to 18 hours a day for two weeks in 2019 and 2020 excluding Sundays Operated heavy machinery Removed rotten potatoes, dirt clods, and rocks from good potatoes\n\n\n\nRexburg Rapids\nRexburg, ID\nLifeguard (2017-2021) Ensured safety around the pool and was first aid/CPR/AED trained Swim Coach (2017-2021) Coached several kids, some later placed highly at State level competitions Swim Teacher (2020-2021) Taught kids safety skills in and around the water and how to improve swimming ability\n\n\n\nGravity Factory\nRexburg, ID Verified patrons followed rules and stayed safe while also demonstrating acrobatic skills to patrons\n\n\n\nCold Stone\nRexburg, ID Ensured cleanliness and great customer service with a team of up to three people"
+  },
+  {
+    "objectID": "resume.html#other-relevant-experience",
+    "href": "resume.html#other-relevant-experience",
+    "title": "My Resume",
+    "section": "",
+    "text": "Served as a missionary for the Church of Jesus Christ of Latter Day Saints from May 2022 - April 2024. Provided service to my community, taught people about Jesus Christ, and mantained a demanding schedule.\nSouthern Colorado Spent 6 months focusing on teaching people the gospel.\nSoutheastern Idaho 18 months of service spent working at food banks, temple, libraries, and many other locations who needed volunteers."
+  },
+  {
+    "objectID": "Competition/project1.html",
+    "href": "Competition/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Story Telling"
+      "Competition",
+      "Project 1"
     ]
   },
   {
@@ -216,88 +112,39 @@
     ]
   },
   {
-    "objectID": "Competition/project4.html",
-    "href": "Competition/project4.html",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Brian Walsh",
+    "section": "",
+    "text": "Resume\n\n\nMarkDown Basics"
+  },
+  {
+    "objectID": "index.html#other-features-in-progress",
+    "href": "index.html#other-features-in-progress",
+    "title": "Brian Walsh",
+    "section": "",
+    "text": "MarkDown Basics"
+  },
+  {
+    "objectID": "Cleansing_Exploration/project3.html",
+    "href": "Cleansing_Exploration/project3.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 4"
-    ]
+    "text": "Paste in a template\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "Competition/project3.html",
-    "href": "Competition/project3.html",
+    "objectID": "Cleansing_Exploration/project4.html",
+    "href": "Cleansing_Exploration/project4.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 3"
-    ]
+    "text": "Paste in a template\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "Competition/project2.html",
-    "href": "Competition/project2.html",
+    "objectID": "Cleansing_Exploration/project2.html",
+    "href": "Cleansing_Exploration/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Competition/project1.html",
-    "href": "Competition/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "competition.html",
-    "href": "competition.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Competition"
-    ]
-  },
-  {
-    "objectID": "competition.html#title-2-header",
-    "href": "competition.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Competition"
-    ]
-  },
-  {
-    "objectID": "exploration.html",
-    "href": "exploration.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "exploration.html#title-2-header",
-    "href": "exploration.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
+    "text": "Paste in a template\n\n\n\n\n Back to top"
   },
   {
     "objectID": "Machine_Learning/project3.html",
@@ -322,43 +169,37 @@
     ]
   },
   {
-    "objectID": "Machine_Learning/project5.html",
-    "href": "Machine_Learning/project5.html",
+    "objectID": "Machine_Learning/project2.html",
+    "href": "Machine_Learning/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Machine Learning",
-      "Project 5"
+      "Project 2"
     ]
   },
   {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "My Resume",
+    "objectID": "Story_Telling/project3.html",
+    "href": "Story_Telling/project3.html",
+    "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "BS in Data Science Winter 2027 Current Position: Student Dispatch Team Lead\n\n\nPython, R, Chemistry/Biology/Biochemistry\n\n\n\n\n\nBYU-Idaho Rexburg, ID 3.7 GPA\n\n\n\nRexburg, ID 3.8 GPA 33 ACT score Madison High School Swim Team (Fall of 2019 and 2020) State Qualifier in 2019 and 2020 seasons MVP of 2020 Madison swim team\n\n\n\n\n\n\nBYU-I Rexburg, ID Operated independently and with coworkers to: Respond to phone calls and assist people in resolving concerns Watched camera footage in relation to legal incidents Direct radio traffic of campus security personnel Promoted to Student Team Lead September 8 2025 Trained new student dispatchers in addition to previous duties\n\n\n\nJeppesen Farms\nRexburg, ID Put in up to 18 hours a day for two weeks in 2019 and 2020 excluding Sundays Operated heavy machinery Removed rotten potatoes, dirt clods, and rocks from good potatoes\n\n\n\nRexburg Rapids\nRexburg, ID\nLifeguard (2017-2021) Ensured safety around the pool and was first aid/CPR/AED trained Swim Coach (2017-2021) Coached several kids, some later placed highly at State level competitions Swim Teacher (2020-2021) Taught kids safety skills in and around the water and how to improve swimming ability\n\n\n\nGravity Factory\nRexburg, ID Verified patrons followed rules and stayed safe while also demonstrating acrobatic skills to patrons\n\n\n\nCold Stone\nRexburg, ID Ensured cleanliness and great customer service with a team of up to three people\n\n\n\n\nServed as a missionary for the Church of Jesus Christ of Latter Day Saints from May 2022 - April 2024. Provided service to my community, taught people about Jesus Christ, and mantained a demanding schedule.\nSouthern Colorado Spent 6 months focusing on teaching people the gospel.\nSoutheastern Idaho 18 months of service spent working at food banks, temple, libraries, and many other locations who needed volunteers."
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 3"
+    ]
   },
   {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "My Resume",
+    "objectID": "Story_Telling/project4.html",
+    "href": "Story_Telling/project4.html",
+    "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "BYU-Idaho Rexburg, ID 3.7 GPA\n\n\n\nRexburg, ID 3.8 GPA 33 ACT score Madison High School Swim Team (Fall of 2019 and 2020) State Qualifier in 2019 and 2020 seasons MVP of 2020 Madison swim team"
-  },
-  {
-    "objectID": "resume.html#job-experience",
-    "href": "resume.html#job-experience",
-    "title": "My Resume",
-    "section": "",
-    "text": "BYU-I Rexburg, ID Operated independently and with coworkers to: Respond to phone calls and assist people in resolving concerns Watched camera footage in relation to legal incidents Direct radio traffic of campus security personnel Promoted to Student Team Lead September 8 2025 Trained new student dispatchers in addition to previous duties\n\n\n\nJeppesen Farms\nRexburg, ID Put in up to 18 hours a day for two weeks in 2019 and 2020 excluding Sundays Operated heavy machinery Removed rotten potatoes, dirt clods, and rocks from good potatoes\n\n\n\nRexburg Rapids\nRexburg, ID\nLifeguard (2017-2021) Ensured safety around the pool and was first aid/CPR/AED trained Swim Coach (2017-2021) Coached several kids, some later placed highly at State level competitions Swim Teacher (2020-2021) Taught kids safety skills in and around the water and how to improve swimming ability\n\n\n\nGravity Factory\nRexburg, ID Verified patrons followed rules and stayed safe while also demonstrating acrobatic skills to patrons\n\n\n\nCold Stone\nRexburg, ID Ensured cleanliness and great customer service with a team of up to three people"
-  },
-  {
-    "objectID": "resume.html#other-relevant-experience",
-    "href": "resume.html#other-relevant-experience",
-    "title": "My Resume",
-    "section": "",
-    "text": "Served as a missionary for the Church of Jesus Christ of Latter Day Saints from May 2022 - April 2024. Provided service to my community, taught people about Jesus Christ, and mantained a demanding schedule.\nSouthern Colorado Spent 6 months focusing on teaching people the gospel.\nSoutheastern Idaho 18 months of service spent working at food banks, temple, libraries, and many other locations who needed volunteers."
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 4"
+    ]
   },
   {
     "objectID": "Story_Telling/project2.html",
@@ -372,82 +213,26 @@
     ]
   },
   {
-    "objectID": "Story_Telling/project1.html",
-    "href": "Story_Telling/project1.html",
+    "objectID": "Full_Stack/project1.html",
+    "href": "Full_Stack/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Story Telling",
+      "Full Stack",
       "Project 1"
     ]
   },
   {
-    "objectID": "Cleansing_Projects/project3.html",
-    "href": "Cleansing_Projects/project3.html",
+    "objectID": "Full_Stack/project5.html",
+    "href": "Full_Stack/project5.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Data Cleansing",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project4.html",
-    "href": "Cleansing_Projects/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project5.html",
-    "href": "Cleansing_Projects/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
+      "Full Stack",
       "Project 5"
     ]
-  },
-  {
-    "objectID": "full_stack.html",
-    "href": "full_stack.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "full_stack.html#title-2-header",
-    "href": "full_stack.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project2.html",
-    "href": "Cleansing_Exploration/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "Cleansing_Exploration/project1.html",
-    "href": "Cleansing_Exploration/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
   },
   {
     "objectID": "notebooks/module01-assessment.html#submission",
@@ -489,14 +274,229 @@
     ]
   },
   {
-    "objectID": "Full_Stack/project1.html",
-    "href": "Full_Stack/project1.html",
+    "objectID": "Full_Stack/project4.html",
+    "href": "Full_Stack/project4.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Full Stack",
+      "Project 4"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project3.html",
+    "href": "Full_Stack/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project5.html",
+    "href": "Story_Telling/project5.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 5"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html",
+    "href": "Story_Telling/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
       "Project 1"
+    ]
+  },
+  {
+    "objectID": "exploration.html",
+    "href": "exploration.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "exploration.html#title-2-header",
+    "href": "exploration.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "Machine_Learning/project5.html",
+    "href": "Machine_Learning/project5.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 5"
+    ]
+  },
+  {
+    "objectID": "Machine_Learning/project1.html",
+    "href": "Machine_Learning/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "competition.html",
+    "href": "competition.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Competition"
+    ]
+  },
+  {
+    "objectID": "competition.html#title-2-header",
+    "href": "competition.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Competition"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project5.html",
+    "href": "Cleansing_Exploration/project5.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "Cleansing_Exploration/project1.html",
+    "href": "Cleansing_Exploration/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "full_stack.html",
+    "href": "full_stack.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Full Stack"
+    ]
+  },
+  {
+    "objectID": "full_stack.html#title-2-header",
+    "href": "full_stack.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Full Stack"
+    ]
+  },
+  {
+    "objectID": "Competition/project2.html",
+    "href": "Competition/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competition",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Competition/project4.html",
+    "href": "Competition/project4.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competition",
+      "Project 4"
+    ]
+  },
+  {
+    "objectID": "Competition/project3.html",
+    "href": "Competition/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competition",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "story_telling.html",
+    "href": "story_telling.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "story_telling.html#title-2-header",
+    "href": "story_telling.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project2.html",
+    "href": "Cleansing_Projects/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project4.html",
+    "href": "Cleansing_Projects/project4.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
+      "Project 4"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project3.html",
+    "href": "Cleansing_Projects/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
+      "Project 3"
     ]
   }
 ]
