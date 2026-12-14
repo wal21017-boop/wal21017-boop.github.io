@@ -91,8 +91,8 @@ website:
         - text: "Story Telling"
           file: story_telling.qmd
         - text: "---"
-        - text: "Project 1"
-          file: Story_Telling/project1.qmd
+        - text: "Fizz Rizz Mocktail Bar"
+          file: Story_Telling/ConsultingProject.qmd
         - text: "---"
         - text: "Project 2"
           file: Story_Telling/project2.qmd
