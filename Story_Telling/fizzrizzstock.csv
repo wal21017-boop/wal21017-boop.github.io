@@ -1,0 +1,62 @@
+Ingredient,Current Stock,Last Restocked,Storage Allocation Used,Date Restocked,Actual number,Expiration Date (Assumed),Total Storage Allocation,Est. Unit Rate,Est. Restock Cost
+Agave Nectar,80 oz,27 days ago,48.5,46340,32,,128 oz,0.14,4.48
+Beef Taquitos,51 pc,13 days ago,69,46354,48,,120 pc,0.63,30.24
+Blackberry Puree,35 oz,10 days ago,25.5,46357,32,46378,60 oz,0.65,20.8
+Breaded Pickle Chips,120 pc,16 days ago,180,46351,96,,300 pc,0.15,14.4
+Chocolate Syrup,50 oz,31 days ago,46.5,46336,32,,96 oz,0.11,3.52
+Cinnamon Stick,4 pc,57 days ago,76,46310,25,,80 pc,0.16,4
+Club Soda,342 oz,6 days ago,42,46361,144,,384 oz,0.049,7.056
+Cola,294 oz,7 days ago,90,46360,144,,384 oz,0.028,4.032
+Cranberry Juice,202 oz,9 days ago,54,46358,128,46379,256 oz,0.035,4.48
+Fresh Lime Juice,128 oz,4 days ago,0,46363,64,46384,128 oz,0.125,8
+Fresh Mint Leaves,240 pc,3 days ago,0,46364,80,46371,240 pc,0.06,4.8
+Ginger Beer,237 oz,10 days ago,51,46357,144,,288 oz,0.083,11.952
+Grenadine,19 oz,23 days ago,109,46344,32,,128 oz,0.33,10.56
+Ground Cinnamon,12 oz,60 days ago,4,46307,8,,16 oz,0.75,6
+Guacamole,96 oz,5 days ago,0,46362,32,46369,96 oz,0.33,10.56
+Horchata Base,214 oz,7 days ago,42,46360,64,46370,256 oz,0.081,5.184
+Jalapeno Poppers,50 pc,12 days ago,90,46355,60,,140 pc,0.53,31.8
+Lemon-Lime Soda,349 oz,6 days ago,35,46361,144,,384 oz,0.028,4.032
+Lime Wedge,100 pc,3 days ago,0,46364,40,46371,100 pc,0.02,0.8
+Lime Wheel,100 pc,3 days ago,0,46364,40,46371,100 pc,0.03,1.2
+Mango Puree,32 oz,10 days ago,32,46357,32,46377,64 oz,0.59,18.88
+Maraschino Cherries,20 pc,11 days ago,130,46356,60,,150 pc,0.1,6
+Marinara Sauce,130 oz,8 days ago,62,46359,64,46380,192 oz,0.035,2.24
+Mini Pepperoni,208 pc,11 days ago,112,46356,120,46386,320 pc,0.017,2.04
+Mini Pizza Crust,44 pc,13 days ago,16,46354,24,46366,60 pc,0.75,18
+Mozzarella Sticks,41 pc,13 days ago,179,46354,80,,220 pc,0.48,38.4
+NA Dark Rum,34 oz,26 days ago,94.5,46341,50,,128 oz,0.94,47
+NA Orange Liqueur,61 oz,29 days ago,35.5,46338,25,,96 oz,0.87,21.75
+NA Peach Schnapps,53 oz,22 days ago,43.5,46345,25,,96 oz,0.79,19.75
+NA Red Wine,116 oz,8 days ago,76,46359,50,46371,192 oz,0.63,31.5
+NA Sparkling Wine,256 oz,5 days ago,0,46362,75,46369,256 oz,0.63,47.25
+NA Spiced Rum,20 oz,25 days ago,108,46342,50,,128 oz,0.94,47
+NA Tequila,96 oz,19 days ago,64,46348,75,,160 oz,0.98,73.5
+NA Triple Sec,57 oz,29 days ago,39.5,46338,25,,96 oz,0.79,19.75
+NA Vodka,88 oz,20 days ago,72,46347,75,,160 oz,0.91,68.25
+NA White Rum,43 oz,9 days ago,149,46358,75,,192 oz,0.91,68.25
+Nacho Cheese Sauce,206 oz,9 days ago,50,46358,64,46379,256 oz,0.051,3.264
+Orange Juice,256 oz,5 days ago,0,46362,128,46376,256 oz,0.05,6.4
+Orange Slice,80 pc,3 days ago,0,46364,30,46371,80 pc,0.03,0.9
+Orange Twist,80 pc,3 days ago,0,46364,30,46371,80 pc,0.03,0.9
+Peach Puree,32 oz,10 days ago,32,46357,32,46378,64 oz,0.59,18.88
+Pico de Gallo,96 oz,4 days ago,0,46363,32,46370,96 oz,0.275,8.8
+Pizza Sauce,112 oz,8 days ago,16.5,46359,64,46380,128 oz,0.038,2.432
+Pomegranate Juice,90 oz,9 days ago,38,46358,64,46380,128 oz,0.073,4.672
+Pretzel Salt,23 oz,67 days ago,9.3,46300,16,,32 oz,0.045,0.72
+Ranch Dressing,151 oz,10 days ago,41.5,46357,64,46385,192 oz,0.07,4.48
+Root Beer / Soda,306 oz,7 days ago,78,46360,144,,384 oz,0.028,4.032
+Salsa,171 oz,6 days ago,21,46361,64,46382,192 oz,0.051,3.264
+Seasoned Ground Beef,160 oz,5 days ago,0,46362,64,46369,160 oz,0.26,16.64
+Shredded Mozzarella,112 oz,7 days ago,16.5,46360,64,46380,128 oz,0.18,11.52
+Simple Syrup,122 oz,10 days ago,70.5,46357,64,46387,192 oz,0.094,6.016
+Sliced Jalapeños,48 oz,26 days ago,16.5,46341,32,,64 oz,0.043,1.376
+Soft Pretzel Twist,38 pc,14 days ago,10,46353,24,,48 pc,0.71,17.04
+Sour Cream,107 oz,11 days ago,21,46356,48,46368,128 oz,0.18,8.64
+Sparkling Mineral Water,228 oz,8 days ago,60,46359,144,,288 oz,0.076,10.944
+Strawberry Puree,6 oz,10 days ago,58,46357,32,46378,64 oz,0.56,17.92
+Tortilla Chips,256 oz,7 days ago,64,46360,128,46381,320 oz,0.13,16.64
+Vanilla Ice Cream,164 oz,15 days ago,92,46352,128,,256 oz,0.047,6.016
+Watermelon Puree,22 oz,10 days ago,42,46357,32,46378,64 oz,0.59,18.88
+Whipped Cream,57 oz,6 days ago,7,46361,32,46382,64 oz,0.23,7.36
+Whole Milk,-312 oz,62 days ago,568,46305,128,46319,256 oz,0.033,4.224

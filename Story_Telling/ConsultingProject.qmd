@@ -1,0 +1,136 @@
+---
+title: "Fizz Rizz Reports"
+author: "Brian Walsh"
+output: 
+  html_document:
+    theme: cosmo
+    code_folding: hide
+---
+
+# Background {.tabset}
+
+Fizz Rizz is a mocktail bar in Rexburg. This project will help with inventory refilling and data analysis for the company. 
+
+## Inventory Predictor 
+
+The following is a visualization of the current restock need as predicted by a logistic regression. Ingredients highlighted with a red dot are predicted to have a 75% chance or lower of having enough stock for the night, while Ingredients with an orange, yellow, or green dot have greater than 75%, 85%, or 95% chance or higher of having enough to cover the respective orders for the day. The percent of inventory remaining is also shown.
+
+```{r, warning = FALSE, message = FALSE, fig.width = 10}
+library(tidyverse)
+library(zoo)
+library(pander)
+library(scales)
+fiz <- read.csv("fizzrizz.csv", stringsAsFactors = T)
+fiz2 <- read.csv("fizzrizzstock.csv", stringsAsFactors = T)
+fiz3 <- read.csv("fizzrizzrecipes.csv", stringsAsFactors = T)
+
+#head(fiz)
+#head(fiz2)
+#head(fiz3)
+
+# pairs(fiz, panel = panel.smooth)
+fiz1 <- fiz %>%
+  mutate(Sales.Date = mdy(Date))
+
+groupfiz <- fiz1 %>%
+  group_by(Sales.Date, Item.Name, Day.of.Week) %>%
+  summarise(Num.Sold = sum(Qty))
+  
+# ggplot(groupfiz, aes(x=Sales.Date, y=Num.Sold, color = Item.Name)) + geom_point()
+
+groupfizrecipe <- fiz3 %>%
+  filter(substr(Ingredient,1,3)  != "Jal", substr(Ingredient,1,3)  != "Sli") %>%
+  left_join(fiz2, by = join_by(Ingredient), relationship = "many-to-many") %>%
+  filter(substr(Ingredient,1,3)  != "Jal", substr(Ingredient,1,3)  != "Sli") %>%
+  group_by(Ingredient, Menu.Item) %>%
+  summarize(Amount = median(Amount), Total.Storage.Allocation = mean(Actual.number),  Est..Restock.Cost = mean(Est..Restock.Cost)) %>%
+  left_join(groupfiz, by = join_by(Menu.Item == Item.Name), relationship = "many-to-many")
+
+daily_ing <- groupfizrecipe %>%
+  filter(!is.na(Sales.Date)) %>%
+  group_by(Ingredient, Sales.Date, Total.Storage.Allocation, Est..Restock.Cost) %>%
+  summarize(
+    Daily.Ing.Used = sum(Num.Sold * Amount, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+tempfiz <- daily_ing %>%
+  arrange(Ingredient, Sales.Date) %>%
+  group_by(Ingredient) %>%
+  mutate(times_inv_over = floor( cumsum(Daily.Ing.Used)/Total.Storage.Allocation), total_left = Total.Storage.Allocation - (cumsum(Daily.Ing.Used)) %% Total.Storage.Allocation) %>%
+  mutate(percent_left = total_left/Total.Storage.Allocation) %>%
+  ungroup()
+
+num_days <- tempfiz %>%
+  group_by(Ingredient, times_inv_over) %>%
+  mutate(num.days = row_number(), over_week = if_else(row_number() == max(row_number()), 0, 1)) %>%
+  ungroup()
+
+# 1. Fit your final model
+myglm <- glm(over_week ~ num.days * percent_left + Ingredient,
+             family = binomial,
+             data = num_days)
+
+# 2. Get the latest row per ingredient, predict restock risk, and format inventory left
+current_status <- num_days %>%
+  group_by(Ingredient) %>%
+  slice_tail(n = 1) %>%
+  ungroup() %>%
+  mutate(
+    restock_prob = predict(myglm, newdata = ., type = "response"),
+    inv_left_label = percent(percent_left, accuracy = 1)
+  ) %>%
+  # Keep highest inventory risk at the top-left of the grid
+  arrange((restock_prob)) %>%
+  mutate(
+    col = rep(1:3, length.out = n()),
+    row = ceiling(row_number() / 3)
+  )
+
+# 3. Plot the 3-column grid with inventory remaining labels & restock risk colors
+ggplot(current_status, aes(x = col, y = -row)) +
+  geom_point(aes(color = restock_prob), size = 6) +
+  geom_text(
+    aes(label = paste0(Ingredient, " (~", inv_left_label, " left)")),
+    hjust = 0,
+    nudge_x = 0.12,
+    size = 3.2
+  ) +
+  scale_color_gradientn(
+    colours = c("#2ECC71", "#2ECC71", "#FFD700", "#FF8C00",  "#E74C3C", "#E74C3C"),
+    values  = rescale(c(1, 0.95, 0.85, 0.75, 0.50, 0)),
+    limits  = c(0, 1),
+    labels  = percent_format(accuracy = 1),
+    name    = "Probability of\nSufficient Inventory"
+  ) +
+  xlim(0.8, 3.9) +
+  theme_void() +
+  labs(
+    title = "Current Inventory Restock Status",
+    subtitle = "Circle color = predicted restock need | Label = % inventory remaining"
+  )
+```
+
+Watermelon Puree and Lime Juice appear to be used quite heavily, as they have a decent chance of running out despite having around 50% of inventory remaining each. This seems to indicate that more storage should be allocated to them to prevent running out of them in the future. It is recommended that each ingredient in the orange/red be restocked, as having a 25% chance or greater of running out of the particular ingredient is high enough that is seems almost inevitable that at least a couple of those ingredients will run out by the end of the night.
+
+## Sales by Category
+
+```{r, message = F, warning = F, fig.width = 10}
+# fiz1
+# fiz1
+byui_events <- fiz1 %>%
+  filter(BYUI.Event != "None", month(Sales.Date) %in% c(11,12))
+cat_fiz <- fiz1 %>%
+  group_by(Category, Sales.Date) %>%
+  summarize(Dollars.Sold = sum(Total)) %>%
+  filter(month(Sales.Date) %in% c(11,12))
+
+ggplot(cat_fiz, aes(x=Sales.Date, y=Dollars.Sold, color = Category)) + 
+  geom_line(linewidth = 1) +
+  geom_vline(data = byui_events, inherit.aes = F, mapping = aes(xintercept = Sales.Date, color = BYUI.Event), linetype = "dashed", linewidth = 1) +
+  labs(x = "Sales Date", y="Gross Revenue", title = "Sales Increase During BYUI Events", color = "", subtitle = "Sales Separated By Menu Category") +
+  scale_color_manual(values = c("orange", "purple", "darkgreen", "#0050ff", "darkred", "hotpink", "#aaa")) +
+  theme(plot.subtitle = element_text(size = 8), panel.background = element_blank(), panel.grid = element_line(color = "#ddd"), panel.grid.minor = element_blank())
+# ?element_line
+```
+
